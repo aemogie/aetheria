@@ -64,8 +64,7 @@
                      (service-extension home-font-service-type (const #f))
                      (service-extension home-dbus-service-type (const #f))
                      (service-extension home-pipewire-service-type (const #f))
-                     (service-extension home-emacs-service-type
-                                        (const (list (home-emacs-configuration))))))))
+                     (service-extension home-emacs-service-type (const '()))))))
 
 (define %aetheria-desktop-home-services
   (list
